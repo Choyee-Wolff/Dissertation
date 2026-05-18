@@ -1,0 +1,40 @@
+name,type,postcode,Latitude,Longitude
+Christ's College,college,CB2 3BU,52.206169,0.12165
+Churchill College,college,CB3 0DS,52.214031,0.10143
+Clare College,college,CB2 1TL,52.205815,0.116323
+Clare Hall,college,CB3 9AL,52.204214,0.10524
+Corpus Christi College,college,CB2 1RH,52.203235,0.117997
+Darwin College,college,CB3 9EU,52.200206,0.113531
+Downing College,college,CB2 1DQ,52.201108,0.124138
+Emmanuel College,college,CB2 3AP,52.204101,0.124844
+Fitzwilliam College,college,CB3 0DG,52.214905,0.105615
+Girton College,college,CB3 0JG,52.229011,0.08355
+Gonville & Caius College,college,CB2 1TA,52.205929,0.117305
+Homerton College,college,CB2 8PH,52.185514,0.136041
+Hughes Hall,college,CB1 2EW,52.20083,0.132723
+Jesus College,college,CB5 8BL,52.209158,0.122933
+King's College,college,CB2 1ST,52.204569,0.11584
+Lucy Cavendish College,college,CB3 0BU,52.211392,0.109479
+Magdalene College,college,CB3 0AG,52.210762,0.116554
+Murray Edwards College,college,CB3 0DF,52.214185,0.107806
+Newnham College,college,CB3 9DF,52.199925,0.107582
+Pembroke College,college,CB2 1RF,52.201752,0.119252
+Peterhouse,college,CB2 1RD,52.200461,0.118699
+Queens' College,college,CB3 9ET,52.202134,0.11387
+Robinson College,college,CB3 9AN,52.205316,0.104332
+Selwyn College,college,CB3 9DQ,52.201471,0.106396
+Sidney Sussex College,college,CB2 3HU,52.207354,0.120566
+St Catharine's College,college,CB2 1RL,52.203028,0.116894
+St Edmund's College,college,CB3 0BN,52.213022,0.108634
+St John's College,college,CB2 1TP,52.208717,0.115886
+Trinity College,college,CB2 1TQ,52.207091,0.116708
+Trinity Hall,college,CB2 1TJ,52.205724,0.115697
+Wolfson College,college,CB3 9BB,52.198476,0.100888
+Sidgwick Site,major_site,CB3 9DA,52.200839,0.109975
+Downing Site,major_site,CB2 3EN,52.201871,0.12375
+New Museums Site,major_site,CB2 3QH,52.2035,0.1196
+West Cambridge,major_site,CB3 9DP,52.202395,0.108036
+Old Addenbrooke's Site,major_site,CB2 1AG,52.199952,0.122054
+Cambridge Bio-Medical Campus,major_site,CB2 0BD,52.171694,0.132854
+Cambridge Science Park,major_site,CB4 0FP,52.231788,0.143764
+Eddington,major_site,CB3 1BB,52.221475,0.088544
